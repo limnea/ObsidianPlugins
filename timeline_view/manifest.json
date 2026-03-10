@@ -1,0 +1,9 @@
+{
+	"id": "timeline-view",
+	"name": "Timeline View",
+	"version": "1.0.0",
+	"minAppVersion": "0.15.0",
+	"description": "Create and view interactive timelines with .timeline files. Supports vertical/horizontal layouts, internal links with hover preview, and image embeds.",
+	"author": "Lynn_Aoki",
+	"isDesktopOnly": false
+}

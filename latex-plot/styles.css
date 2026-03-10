@@ -1,0 +1,52 @@
+.latex-plot-container {
+	margin: 1em 0;
+	overflow: hidden;
+	border-radius: 6px;
+	background: var(--background-secondary);
+	padding: 12px;
+}
+
+.latex-plot-title {
+	font-weight: 600;
+	font-size: 0.95em;
+	margin-bottom: 8px;
+	color: var(--text-normal);
+	text-align: center;
+}
+
+.latex-plot-target {
+	width: 100%;
+}
+
+/* Override function-plot's inline SVG styles to respect Obsidian theme */
+.latex-plot-target svg {
+	max-width: 100%;
+	height: auto;
+}
+
+.latex-plot-target .x.axis line,
+.latex-plot-target .y.axis line,
+.latex-plot-target .x.axis path,
+.latex-plot-target .y.axis path {
+	stroke: var(--text-muted);
+}
+
+.latex-plot-target .x.axis text,
+.latex-plot-target .y.axis text {
+	fill: var(--text-muted);
+	font-size: 11px;
+}
+
+.latex-plot-target .grid line {
+	stroke: var(--background-modifier-border);
+	stroke-opacity: 0.5;
+}
+
+.latex-plot-error {
+	color: var(--text-error);
+	background: var(--background-modifier-error);
+	padding: 8px 12px;
+	border-radius: 4px;
+	font-size: 0.85em;
+	white-space: pre-wrap;
+}

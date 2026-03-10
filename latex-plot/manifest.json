@@ -1,0 +1,9 @@
+{
+	"id": "latex-plot",
+	"name": "LaTeX Plot",
+	"version": "1.0.0",
+	"minAppVersion": "0.15.0",
+	"description": "Render LaTeX math formulas as interactive 2D function plots.",
+	"author": "charlesc",
+	"isDesktopOnly": false
+}
